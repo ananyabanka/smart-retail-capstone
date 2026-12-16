@@ -1,0 +1,14 @@
+# secrets
+.env
+# data (the full data lives in Databricks, not in Git)
+data/
+landing/
+logs/
+*.zip
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+# chatbot vector store (Persons 4-5)
+rag/chroma_db/
+upload_batch/

@@ -1,0 +1,35 @@
+{
+  "orders_loaded_until": "2018-12-31 23:59:59",
+  "inventory_loaded_until": "2018-12-31T23:59:59",
+  "reference_loaded": true,
+  "runs": [
+    {
+      "batch_id": "20261215085254_b83cd1",
+      "ran_at": "2026-12-15T08:52:54+00:00",
+      "until": "2017-12-31 23:59:59",
+      "rows": {
+        "customers": 99441,
+        "products": 32951,
+        "sellers": 3095,
+        "category_translation": 71,
+        "orders": 45454,
+        "order_items": 51234,
+        "payments": 47871,
+        "reviews": 45370,
+        "inventory": 32951
+      }
+    },
+    {
+      "batch_id": "20261215090612_a53db6",
+      "ran_at": "2026-12-15T09:06:12+00:00",
+      "until": "2018-12-31 23:59:59",
+      "rows": {
+        "orders": 54037,
+        "order_items": 61416,
+        "payments": 56015,
+        "reviews": 53854,
+        "inventory": 9885
+      }
+    }
+  ]
+}
