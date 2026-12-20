@@ -1,11 +1,16 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC # Stage 13 - LangGraph shopping agent (5 read-only tools)
 # MAGIC Needs: `chatbot.py` and `documents/product_catalogue.json` in the repo's `rag/` folder (this notebook sits next to chatbot.py).
 # MAGIC `workspace.gold.customer_segments` from notebook 01 is optional (only adds the segment name to get_customer_orders).
 
 # COMMAND ----------
-# MAGIC %pip install -q chromadb langgraph databricks-langchain
+
+# %pip install -q chromadb langgraph databricks-langchain
 
 # COMMAND ----------
 
@@ -48,6 +53,7 @@ def _resolve(text):
     return exact or [p for p in CATALOGUE if t in p["name"].lower()][:3]
 
 # COMMAND ----------
+
 # MAGIC %md
 # MAGIC ## Tools
 # MAGIC The app passes the signed-in customer's id into `make_tools`, so the model can never pick another customer's id.
@@ -136,6 +142,7 @@ def make_tools(customer_id):
     return [search_products, check_inventory, get_customer_orders, recommend_products, get_return_policy]
 
 # COMMAND ----------
+
 # MAGIC %md ## The agent (LangGraph ReAct loop)
 
 # COMMAND ----------
@@ -171,6 +178,7 @@ def run_agent(customer_id, question, max_steps=10, verbose=True):
     return msgs[-1].content
 
 # COMMAND ----------
+
 # MAGIC %md ## Try it
 
 # COMMAND ----------
@@ -188,6 +196,7 @@ for q in tests:
     print("A:", run_agent(cid, q), "\n")
 
 # COMMAND ----------
+
 # MAGIC %md
 # MAGIC ## Notes
 # MAGIC * `get_customer_orders` uses the Gold `customer_analytics` summary because the Gold contract has no order-line table. If Person 2's Silver layer has an orders table, ask for its name and extend this tool.
