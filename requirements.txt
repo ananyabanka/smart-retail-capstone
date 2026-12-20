@@ -1,7 +1,19 @@
-pandas>=2.0
-numpy>=1.24
-requests>=2.31
-fastapi>=0.110
-uvicorn>=0.27
-pytest>=7.0
-python-dotenv>=1.0
+# Packages for Streamlit Community Cloud (it reads THIS file, in the repo root).
+# Pin the versions marked "PIN" to the ones that work on your laptop - see the deployment steps.
+streamlit
+fastapi
+httpx                      # lets the screens call the back end in-process (API_MODE=inprocess)
+requests
+pandas
+numpy
+python-dotenv
+truststore
+langchain
+langchain-core
+langgraph
+databricks-sql-connector
+databricks-sdk
+mlflow-skinny
+databricks-langchain       # PIN, e.g. databricks-langchain==0.23.0
+langchain-mcp-adapters     # PIN (this one clashed with mcp on the laptop)
+mcp                        # PIN

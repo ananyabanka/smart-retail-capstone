@@ -1,14 +1,19 @@
 # secrets
 .env
-# data (the full data lives in Databricks, not in Git)
-data/
-landing/
-logs/
-*.zip
+
 # Python
 __pycache__/
+*.pyc
 .venv/
+.smart/
 .pytest_cache/
-# chatbot vector store (Persons 4-5)
-rag/chroma_db/
-upload_batch/
+
+# logs
+app.log
+
+# Streamlit secrets - never commit
+.streamlit/secrets.toml
+.venv312/
+
+# app logins (email + password hashes) - made with: python -m app.add_user
+app/users.json

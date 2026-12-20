@@ -1,0 +1,14 @@
+# Streamlit look and feel (read when you run streamlit from the repo root)
+[theme]
+base = "light"
+primaryColor = "#1F4E79"            # deep blue - buttons, links, highlights
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FA" # sidebar and cards
+textColor = "#1C2333"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"              # hide developer menu items for end users
+
+[browser]
+gatherUsageStats = false

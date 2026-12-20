@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+streamlit
+requests
+pandas
+python-dotenv
+langchain
+langchain-core
+langgraph
+databricks-langchain>=0.20   # agent model (Databricks GPT OSS 120B); keeps langchain-core 1.x
+langchain-groq               # backup only
+langchain-google-genai
+databricks-sql-connector
+pytest
+httpx
+truststore
+# Person 4's RAG chatbot (rag/chatbot.py): vector maths + Databricks model endpoints
+numpy
+mlflow-skinny
+databricks-sdk

@@ -1,0 +1,23 @@
+[
+  {
+    "email": "adithyapersonal04@gmail.com",
+    "name": "Adithya",
+    "role": "admin",
+    "customer_id": "",
+    "password_hash": "make this with: python -m app.add_user adithyapersonal04@gmail.com admin"
+  },
+  {
+    "email": "analyst@example.com",
+    "name": "BI Analyst",
+    "role": "analyst",
+    "customer_id": "",
+    "password_hash": "make this with: python -m app.add_user"
+  },
+  {
+    "email": "shopper@example.com",
+    "name": "Demo Shopper",
+    "role": "customer",
+    "customer_id": "<a real 32-character customer_unique_id>",
+    "password_hash": "make this with: python -m app.add_user"
+  }
+]
